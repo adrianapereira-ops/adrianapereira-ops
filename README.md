@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🌸 ¡Hola, soy Adriana! 🎀
+# Holi, soy Adriana <3
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=FFB7C5&center=true&vCenter=true&width=435&lines=Estudiante+de+DAM;Apasionada+de+la+m%C3%BAsica;Jugadora+de+baloncesto;Creando+software+con+estilo+%F0%9F%8C%B8)](https://git.io/typing-svg)
 
